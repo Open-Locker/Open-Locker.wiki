@@ -1,3 +1,5 @@
+In diesem Video ging es darum, sich für eine Sprache und ein Framework im Backend zu entscheiden.
+
 # Grundeinstellung
 
 * Merlin gibt zu bedenken, dass wenn Leute abspringen, er und Sarah zusammen weiterarbeiten müssen und in PHP sehr viel erfahrener sind, weil Java bei beiden ca. 10 Jahre her ist
