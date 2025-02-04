@@ -20,6 +20,7 @@
 
 * Das [Meeting vom 05.02.2025](https://github.com/Open-Locker/Open-Locker/wiki/Meeting%3A-02.02.2025---Java-vs.-PHP) wurde zusammengefasst. Am Donnerstag, dem 06.02.2025 soll das Laravel Projekt aufgesetzt werden
 * Simon schlägt vor an diesem Tag auch die Schnittstelle für den MVP genauer zu definieren
+* Es soll für die Abwesenden und potentielle Neuzugänge gut dokumentiert werden, wie das Projekt aufgesetzt wurde
 
 ## Sonstiges
 
